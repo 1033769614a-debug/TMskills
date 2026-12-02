@@ -8,7 +8,7 @@ Return five clearly distinguishable components:
 2. **Claim-to-evidence map** — problem, conversation, gap, research response, findings, and contribution; label each as supported, incomplete, overstated, or missing.
 3. **Priority diagnosis** — no more than the most consequential issues unless the user requests an exhaustive review.
 4. **Revision** — preserve the study's actual design and findings; never create citations, results, mechanisms, or novelty.
-5. **Audit note** — identify which recommendations come from the verified lecture method, independent evidence, journal requirements, or general editorial judgment.
+5. **Audit note** — attribute recommendations to the webinar, dated editor Q&A, a published case analysis, evidence about the manuscript's topic, verified journal requirements, or editorial judgment. When a case informs a revision, name the article, the reasoning move it illustrates, and the evidence the current manuscript would need to make the corresponding claim.
 
 ## Quick assessment
 

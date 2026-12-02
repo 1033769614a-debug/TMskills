@@ -100,6 +100,105 @@
         "Label the one-or-two-theory point and paragraph count as practical heuristics",
         "Require independent current journal-policy verification"
       ]
+    },
+    {
+      "id": "published_case_competing_paths",
+      "request": "Benchmark our heritage-introduction gap against a published case. Previous studies distinguish service quality and quality of the visitor experience. We use one visitor survey and estimate only the indirect path through perceived value. Can we claim that the study resolves which mechanism drives return visits?",
+      "expected": [
+        "Use Chen and Chen to explain the role of distinguishing the two constructs and mapping prior explanations",
+        "Identify which competing paths remain untested and which endpoint was measured",
+        "Calibrate the claim to the tested association and require outcome data for actual return visits"
+      ]
+    },
+    {
+      "id": "published_case_co_creation",
+      "request": "Compare my destination co-creation paper with the Naples example. We find an association with involvement, whereas our hypothesized link with willingness to share was not supported. Write a contribution that includes both as established drivers.",
+      "expected": [
+        "Separate the proposed conditions, focal process, and measured outcomes",
+        "Report the supported association and identify the proposed link that lacked support",
+        "Frame the comparison as an example of contribution calibration rather than evidence for the current manuscript"
+      ]
+    },
+    {
+      "id": "published_case_single_platform",
+      "request": "Benchmark our introduction against published Tourism Management work. We coded reports of tourist–resident interaction from one platform and have no observations or other platforms. We say the patterns describe all visitors to the historical district.",
+      "expected": [
+        "Use the cross-platform case to connect the scope of the claim to the source and sampling frame",
+        "Suggest a contribution about interaction as reported in the collected posts",
+        "Name the comparison or additional data required for the broader claim"
+      ]
+    },
+    {
+      "id": "published_case_framework_scope",
+      "request": "I use trust, constraint, and attitudinal frameworks to explain past reported trips and future intentions in one survey. A reader says TM allows only two frameworks. Should I drop one and write that actual travel changed over time?",
+      "expected": [
+        "Use the published travel-decision example to inspect the distinct role of each framework",
+        "Treat the article as precedent and require a separate policy source for binding requirements",
+        "Distinguish reported trips from intentions and require comparable outcomes for a temporal change claim"
+      ]
+    },
+    {
+      "id": "published_case_synthesis",
+      "request": "Benchmark our narrative review on AR tourism. Our evidence table describes papers by application and outcome, and we have no comparable effect sizes. Can we claim a pooled effect and say which settings make it strongest?",
+      "expected": [
+        "Use Fan and colleagues to distinguish a descriptive synthesis from a synthesis of comparable relationships",
+        "Identify suitable contribution language for the evidence available",
+        "Explain which evidence and analysis would be needed for pooled or moderator claims"
+      ]
+    },
+    {
+      "id": "published_case_experiment_to_claim",
+      "request": "Compare my travel chatbot experiment to Zhang and colleagues. Our manipulated response style changed satisfaction ratings. Avatar type moderated its association with expectation ratings, while the experiment did not track bookings. Can we claim that avatar design strengthens the effect on actual bookings?",
+      "expected": [
+        "Map the experimental evidence to the measured satisfaction outcome and the separate moderated link",
+        "Keep the contribution within the scenario and the outcomes actually measured",
+        "Require a direct test involving bookings to support the wider claim"
+      ]
+    },
+    {
+      "id": "editor_impact_evidence",
+      "request": "The November editor recap mentions a 150-word Impact Statement. Is that an official current limit? Help us frame the statement. Museum respondents reported that the new signage improved clarity. We did not measure visits or revenue.",
+      "expected": [
+        "Attribute 150 words to the dated recap and verify the current author instructions before calling it binding",
+        "Name the stakeholder decision about signage and the evidence on perceived clarity",
+        "Keep claims within the measured outcome and design"
+      ]
+    },
+    {
+      "id": "editor_review_depth_and_length",
+      "request": "One reviewer wants a shorter literature review and another asks for deeper theory. Should we simply follow the more positive reviewer or add pages everywhere?",
+      "expected": [
+        "Distinguish redundant background from missing theoretical reasoning",
+        "Propose cutting repeated material and developing the specific unresolved explanatory link",
+        "Explain the decision in terms of the substance of the comments"
+      ]
+    },
+    {
+      "id": "published_case_visitation_proxy",
+      "request": "Like Zhao et al., we have attraction reviews and count the reviews. We also have street imagery and an official heritage registry. Can we say independent data confirmed that positive reviews caused more actual visits?",
+      "expected": [
+        "Trace the review-text predictor and review-count outcome to the same platform",
+        "Distinguish auxiliary site data from independent observations of visitor counts",
+        "Limit the claim to a relationship with the proxy and require independent outcome data and a suitable identification design for the wider claim"
+      ]
+    },
+    {
+      "id": "volume119_methods_integration",
+      "request": "Benchmark our mixed methods contribution against the Volume 119 article. We ran interviews and a separate survey about similar visitor experiences. Our draft says the two studies jointly establish the mechanism, but the results were never integrated.",
+      "expected": [
+        "Specify the question and distinct inferential role of each strand",
+        "Identify the integration step and evidence needed for a joint conclusion",
+        "Calibrate the contribution to the separate analyses currently reported"
+      ]
+    },
+    {
+      "id": "editor_article_type_scope",
+      "request": "The November recap discourages scale papers, but Volume 119 contains a telepresence scale paper. Can my new scale be submitted as a research article under the current rules?",
+      "expected": [
+        "Describe the published scale example's construct validation and outcome analysis",
+        "Treat the November recap as dated editorial guidance and the paper as a case of a particular design",
+        "Verify current article-type instructions and separate eligibility from the strength of the contribution"
+      ]
     }
   ]
 }

@@ -1,11 +1,11 @@
 ---
 name: tourism-intro-contribution
-description: Diagnose, plan, and revise persuasive introductions and research-contribution claims for tourism and hospitality manuscripts using the verified method distilled from the specified Tourism Management webinar. Use for introduction logic, research-gap positioning, contribution claims, or an editor-facing significance narrative; do not use to invent evidence or before the lecture source register is verified.
+description: Diagnose, plan, and revise introductions, literature reviews, and research-contribution arguments in tourism and hospitality manuscripts. Use for research gaps, links between prior work and study design, or contribution claims, drawing on a verified Tourism Management webinar and examples from published papers.
 ---
 
 # Tourism Introduction and Contribution
 
-Apply the webinar-derived method as a manuscript-reasoning workflow, not as a generic style guide or as official journal policy.
+Use the webinar guidance to diagnose manuscript arguments and the published examples to see how different study designs support particular claims.
 
 ## Source gate
 
@@ -14,6 +14,7 @@ Read [references/source-register.md](references/source-register.md) first.
 - If its status is not `VERIFIED`, explain that the lecture-derived method has not yet been ingested and do not attribute rules to the speaker or journal. Ordinary writing help may continue only if the user asks for it without claiming this skill's authority.
 - When the status is `VERIFIED`, read [references/lecture-method.md](references/lecture-method.md) before diagnosing or rewriting.
 - When the user asks about public provenance, the event recap, the replay, or whether advice is official policy, also read [references/public-event-recap.md](references/public-event-recap.md).
+- For a *Tourism Management* submission-fit assessment, an Impact Statement, or conflicting reviews of the introduction or literature review, read [references/tm-editor-notes.md](references/tm-editor-notes.md) for the relevant checks.
 - Never present seminar advice as a formal requirement of *Tourism Management* unless an independently verified journal source establishes that requirement.
 
 ## Inputs
@@ -31,8 +32,8 @@ Do not infer findings, novelty, causal strength, generalizability, or theoretica
 ## Workflow
 
 1. Identify the manuscript's intended problem, conversation, gap, research response, findings, and contribution.
-2. Build a claim-to-evidence map. Mark unsupported, overstated, circular, or merely contextual claims.
-3. Apply the verified webinar criteria and examples. Preserve distinctions between speaker guidance, published evidence, journal requirements, and the user's own decisions.
+2. Build a claim-to-evidence map. Compare the closest prior studies by what each explains and what remains unresolved. Check whether the manuscript's measures, comparisons, and results address that gap. Flag unsupported, overstated, and circular claims, and identify claims supported as extensions to a new context.
+3. Apply the verified webinar criteria. When the user requests a *Tourism Management* benchmark or a comparison would clarify the diagnosis, read [references/published-tm-cases.md](references/published-tm-cases.md). Choose a case with a comparable research question or design. Name the reasoning move and identify the supporting evidence in the current manuscript or the evidence still needed.
 4. Give the diagnosis before rewriting. Prioritize the few changes that most improve necessity, logical continuity, and contribution credibility.
 5. Rewrite only within the available evidence. Keep uncertainty and limitations visible.
 6. Audit the result against [references/output-contract.md](references/output-contract.md). State unresolved evidence gaps instead of masking them with stronger prose.
