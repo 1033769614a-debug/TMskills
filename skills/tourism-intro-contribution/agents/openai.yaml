@@ -1,4 +1,4 @@
 interface:
   display_name: "Tourism Introduction & Contribution"
-  short_description: "Build persuasive tourism introductions and contributions"
-  default_prompt: "Use $tourism-intro-contribution to diagnose and strengthen my paper introduction and research contributions."
+  short_description: "Review or make targeted revisions to tourism manuscripts"
+  default_prompt: "Use $tourism-intro-contribution in Review mode to assess my introduction, literature review, and contribution claims."

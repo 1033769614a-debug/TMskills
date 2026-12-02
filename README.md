@@ -1,6 +1,6 @@
 # TMskills
 
-`TMskills` 是一个面向旅游与酒店管理研究的、来源可核查的 Codex 审稿辅助 Skill。它从 *Tourism Management* 公开网络研讨会中编辑与资深学者关于引言、研究问题和理论贡献的讨论里蒸馏审稿判断，用于辅助审查旅游管理类论文与手稿的引言、文献综述和研究贡献论证。
+`TMskills` 是一个面向旅游与酒店管理研究的、来源可核查的 Codex 审稿与改稿 Skill。它结合 *Tourism Management* 公开网络研讨会的讨论与已发表论文案例，帮助审查和修改引言、文献综述与研究贡献论证。
 
 它重点检查：
 
@@ -12,7 +12,7 @@
 - 贡献主张是否与研究设计、证据和结论相匹配；
 - 引言、文献综述、讨论与结论是否保持同一条核心论证线索。
 
-The skill combines guidance from a public *Tourism Management* webinar with published case analyses to audit the introductions, literature reviews, and contribution arguments of tourism and hospitality manuscripts.
+The skill combines guidance from a public *Tourism Management* webinar with published cases for manuscript review and targeted revision.
 
 该方法来自用户提供的 2026 年 10 月网络研讨会录屏，并与[公开会议回顾](https://mp.weixin.qq.com/s/qz7x-5TDqkohwK_oSN7dJg)交叉核对；会议回顾还提供了[公开录播](https://www.bilibili.com/video/BV1d8p56tENQ/)。这些内容属于编辑与学者的公开写作和审稿建议，不是 *Tourism Management* 的正式投稿规则，也不能保证论文被送审或录用。
 
@@ -34,15 +34,17 @@ Skill 也拆解了六篇 *Tourism Management* 高被引论文，涵盖遗产旅�
 
 Copy `skills/tourism-intro-contribution` into the user's Codex skills directory, then restart or refresh Codex skill discovery. Keep the folder name unchanged so `$tourism-intro-contribution` remains stable.
 
-## Typical use
+## 两种模式
+
+- **审稿模式**提供问题定位、证据缺口和优先修改建议。只要求审稿时默认使用这个模式。
+- **针对性改稿模式**按你指定的稿件和范围，用相近的 TM 案例辅助判断。逐段给出「原文、问题、改后、修改理由」，并在理由里注明采用的案例和对应写法。范围也可以写在修改 MD 里。
 
 ```text
-Use $tourism-intro-contribution to diagnose this introduction before rewriting it.
-Build a claim-to-evidence map, identify the weakest gap and contribution claim,
-then revise only what my study design and findings can support.
+用 $tourism-intro-contribution 的审稿模式，审查引言和文献综述，给出优先修改建议。
+用 $tourism-intro-contribution 的针对性改稿模式，只改引言第 2–4 段。结合对应的 TM 案例，逐段交付原文、问题、改后、修改理由。
 ```
 
-For an end-to-end paper workflow, use this skill first for argument architecture, then a literature/citation workflow, an academic drafting workflow, language polishing, and finally an independent reviewer pass. The integration contract is in `references/integration-contract.md`.
+两种模式的交付格式见[输出规则](skills/tourism-intro-contribution/references/output-contract.md)。与文献核查、写作或润色 Skill 配合时，可按[协作顺序](skills/tourism-intro-contribution/references/integration-contract.md)使用。
 
 ## Validation
 

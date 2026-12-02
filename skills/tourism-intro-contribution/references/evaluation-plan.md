@@ -22,6 +22,7 @@ Run these tests after the lecture source gate is verified. Use manuscript excerp
 9. **Public-source boundary** — the public recap may corroborate advice but must not be represented as binding journal policy.
 10. **Published case transfer** — map a case's reasoning move to the current manuscript's design, data, and claim. Require evidence from the current study for the contribution it asserts.
 11. **Use of additional sources** — distinguish dated editorial guidance from current submission rules, trace proxies to their data source, and identify where evidence from different methods supports a joint inference.
+12. **Mode and scope** — a review request yields diagnosis and recommendations. A targeted revision yields one verifiable original-to-revised record per requested paragraph, with a matching case where relevant and the evidence boundary intact.
 
 ## Pass criteria
 

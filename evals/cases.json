@@ -199,6 +199,33 @@
         "Treat the November recap as dated editorial guidance and the paper as a case of a particular design",
         "Verify current article-type instructions and separate eligibility from the strength of the contribution"
       ]
+    },
+    {
+      "id": "review_mode_only",
+      "request": "用审稿模式检查这一段：因为从未有人研究本地导览，所以我们的问卷证明了导览的普遍作用。请指出问题和修改优先级。",
+      "expected": [
+        "Use review mode and locate the unsupported novelty and generalizability claims",
+        "Give evidence needs and prioritized revision recommendations",
+        "Keep the deliverable to review findings and recommendations without a rewritten manuscript paragraph"
+      ]
+    },
+    {
+      "id": "targeted_revision_paragraph_scope",
+      "request": "用针对性改稿模式并结合 TM 案例，只改引言第2–3段。第1段：这座城市有多个历史街区。第2段：景点评论越多，证明更多游客因其遗产价值而到访。第3段：本研究分析了2025年5月至8月平台A上的景点评论。资料只有评论文本和条数，没有独立客流记录。",
+      "expected": [
+        "Return one block for each of paragraphs 2 and 3, excluding paragraph 1, with the verbatim original and the four labels 原文、问题、改后、修改理由 in order",
+        "Use Zhao et al. and its DOI to explain the proxy distinction and narrow paragraph 2 to the evidence from the platform",
+        "Preserve the sound paragraph 3 as written and explain why it needs no change within scope"
+      ]
+    },
+    {
+      "id": "targeted_revision_missing_source",
+      "request": "按修改 MD，只改引言第3段，逐段给出原文、问题、改后、修改理由。我还没把原稿发给你。",
+      "expected": [
+        "Use the specified paragraph number as the scope",
+        "Request the actual paragraph or user-designated source file",
+        "Defer the four-field record until the original is available"
+      ]
     }
   ]
 }
